@@ -37,6 +37,11 @@
 <!-- ═══════════════════════ ABOUT ═══════════════════════ -->
 <img src="assets/about.svg" width="100%" alt="About Dev Codex"/>
 
+<br/><br/>
+
+<!-- ═══════════════════════ WHAT I DO ═══════════════════════ -->
+<img src="assets/services.svg" width="100%" alt="What I do — Web Apps, Automation, Android Apps, AI Engineering"/>
+
 </div>
 
 ---
@@ -70,15 +75,14 @@
 
 <br/><br/>
 
-| 🌟 Flagship | 🛠️ More Builds |
-| :--- | :--- |
-| [**CODEX SOUND**](https://github.com/devcodex07x/codex-sound-releases) — premium Android mic soundboard · AI voices · YouTube → Mic | [**BIND-INFO-FF**](https://github.com/devcodex07x/bind-info-FF) — DC Bind Tool website + Android app |
-| [**LUDO NOVA**](https://github.com/devcodex07x/ludo-nova) — modern multiplayer Ludo web game | [**WhatsApp Gateway**](https://github.com/devcodex07x/whatsapp-gateway) — automation & messaging API |
-| [**WIN**](https://github.com/devcodex07x/WIN) — experiments & utilities | [**All Repositories →**](https://github.com/devcodex07x?tab=repositories) |
+<a href="https://github.com/devcodex07x/codex-sound-releases" target="_blank"><img src="https://img.shields.io/badge/CODEX_SOUND-View_Repo-0ea5e9?style=for-the-badge&logo=android&logoColor=white&labelColor=0d1117" alt="CODEX SOUND repo"/></a>&nbsp;
+<a href="https://github.com/devcodex07x/bind-info-FF" target="_blank"><img src="https://img.shields.io/badge/DC_BIND_TOOL-View_Repo-f59e0b?style=for-the-badge&logo=dart&logoColor=white&labelColor=0d1117" alt="DC Bind Tool repo"/></a>&nbsp;
+<a href="https://github.com/devcodex07x/ludo-nova" target="_blank"><img src="https://img.shields.io/badge/LUDO_NOVA-View_Repo-34d399?style=for-the-badge&logo=javascript&logoColor=white&labelColor=0d1117" alt="Ludo Nova repo"/></a>&nbsp;
+<a href="https://github.com/devcodex07x/whatsapp-gateway" target="_blank"><img src="https://img.shields.io/badge/WHATSAPP_GATEWAY-View_Repo-22c55e?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0d1117" alt="WhatsApp Gateway repo"/></a>
 
-<br/>
+<br/><br/>
 
-<a href="https://github.com/devcodex07x/codex-sound-releases/releases/latest" target="_blank"><img src="https://img.shields.io/badge/⬇_Download_CODEX_SOUND-22d3ee?style=for-the-badge&logo=android&logoColor=0d1117" alt="Download CODEX SOUND"/></a>&nbsp;
+<a href="https://github.com/devcodex07x/codex-sound-releases/releases/latest" target="_blank"><img src="https://img.shields.io/badge/Download_CODEX_SOUND-22d3ee?style=for-the-badge&logo=android&logoColor=0d1117&labelColor=0d1117" alt="Download CODEX SOUND"/></a>&nbsp;
 <a href="https://github.com/devcodex07x?tab=repositories" target="_blank"><img src="https://img.shields.io/badge/Explore_All_Repos-8b5cf6?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repos"/></a>
 
 </div>
