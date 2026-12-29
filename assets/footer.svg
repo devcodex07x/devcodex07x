@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 190" width="1280" height="190" fill="none">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1280" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#05070f"/><stop offset="0.5" stop-color="#080d1c"/><stop offset="1" stop-color="#0d0a1f"/>
+    </linearGradient>
+    <linearGradient id="fw1" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="0.5" stop-color="#8b5cf6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#f472b6" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="fw2" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0ea5e9" stop-opacity="0.6"/>
+      <stop offset="0.5" stop-color="#7c3aed" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#ec4899" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="ft" x1="430" y1="0" x2="850" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a5f3fc"/>
+      <stop offset="0.5" stop-color="#c4b5fd"/>
+      <stop offset="1" stop-color="#f9a8d4"/>
+    </linearGradient>
+    <linearGradient id="fborder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.38"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.22"/>
+    </linearGradient>
+    <filter id="fwblur" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+    <clipPath id="fclip"><rect width="1280" height="190" rx="28"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#fclip)">
+    <rect width="1280" height="190" fill="url(#fbg)"/>
+    <path d="M0 150 C 220 100, 420 195, 640 145 S 1060 100, 1280 150 V190 H0 Z" fill="url(#fw1)" filter="url(#fwblur)" opacity="0.75">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M0 150 C 220 100, 420 195, 640 145 S 1060 100, 1280 150 V190 H0 Z;
+                M0 156 C 220 188, 420 108, 640 154 S 1060 188, 1280 142 V190 H0 Z;
+                M0 150 C 220 100, 420 195, 640 145 S 1060 100, 1280 150 V190 H0 Z"/>
+    </path>
+    <path d="M0 166 C 200 132, 430 198, 660 162 S 1080 132, 1280 168 V190 H0 Z" fill="url(#fw2)" opacity="0.85">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0 166 C 200 132, 430 198, 660 162 S 1080 132, 1280 168 V190 H0 Z;
+                M0 160 C 200 194, 430 128, 660 166 S 1080 196, 1280 160 V190 H0 Z;
+                M0 166 C 200 132, 430 198, 660 162 S 1080 132, 1280 168 V190 H0 Z"/>
+    </path>
+
+    <text x="640" y="58" text-anchor="middle" font-family="'Segoe UI','Inter',Arial,sans-serif" font-weight="800" font-size="27" fill="url(#ft)">Thanks for stopping by</text>
+    <text x="640" y="86" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12.5" fill="#cbd5e1">Design. Code. Ship. Repeat. — <tspan fill="#a5f3fc" font-weight="700">Dev Codex</tspan></text>
+    <rect x="0.75" y="0.75" width="1278.5" height="188.5" rx="28" stroke="url(#fborder)" stroke-width="1.5"/>
+  </g>
+</svg>

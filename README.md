@@ -5,10 +5,8 @@
 
 <br/><br/>
 
-<!-- ═══════════════════════ ANIMATED TAGLINE ═══════════════════════ -->
-<a href="https://github.com/devcodex07x">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=900&color=A5F3FC&center=true&vCenter=true&width=900&lines=DEV+CODEX+%E2%80%94+Full+Stack+Developer;Web+%E2%80%A2+Python+%E2%80%A2+Java+%E2%80%A2+Kotlin;Building+CODEX+SOUND+%26+open+source+magic;Welcome+to+my+glass+universe+%E2%9C%A6" alt="typing animation"/>
-</a>
+<!-- ═══════════════════════ ANIMATED TAGLINE (self-hosted) ═══════════════════════ -->
+<img src="assets/typing.svg" width="100%" alt="DEV CODEX — Full Stack Developer"/>
 
 <br/><br/>
 
@@ -48,20 +46,8 @@
 
 <div align="center">
 
-## ⚡ Tech Arsenal
-
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,java,kotlin,dart,html,css,tailwind,php,mysql,postgres,firebase,git,github,linux,docker,vscode,androidstudio&perline=11" alt="tech stack"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Web_Development-22d3ee?style=flat-square&labelColor=0d1117" alt="Web"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=0d1117" alt="Python"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white&labelColor=0d1117" alt="Java"/>
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white&labelColor=0d1117" alt="Kotlin"/>
-<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white&labelColor=0d1117" alt="Dart"/>
-<img src="https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white&labelColor=0d1117" alt="Android"/>
-<img src="https://img.shields.io/badge/AI_Engineering-8b5cf6?style=flat-square&labelColor=0d1117" alt="AI"/>
-<img src="https://img.shields.io/badge/UI%2FUX_Design-ec4899?style=flat-square&labelColor=0d1117" alt="UI/UX"/>
+<!-- ═══════════════════════ TECH STACK (self-hosted) ═══════════════════════ -->
+<img src="assets/stack.svg" width="100%" alt="Tech arsenal — TypeScript, JavaScript, React, Next.js, Node.js, Python, Java, Kotlin, Dart, HTML5, CSS3, Tailwind, PHP, MySQL, PostgreSQL, Firebase, Git, GitHub, Linux, Docker, Android, AI"/>
 
 </div>
 
@@ -93,17 +79,12 @@
 
 ## 📊 GitHub Universe
 
-<img src="https://github-readme-stats.vercel.app/api?username=devcodex07x&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&hide_border=true&border_radius=18&bg_color=0A0F1F&title_color=A5F3FC&text_color=CBD5E1&icon_color=C4B5FD" width="48%" alt="GitHub stats"/>
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devcodex07x&layout=compact&langs_count=8&hide_border=true&border_radius=18&bg_color=0A0F1F&title_color=A5F3FC&text_color=CBD5E1" width="42%" alt="Top languages"/>
+<!-- Self-hosted glass cards — regenerated daily by .github/workflows/update-profile-cards.yml -->
+<img src="assets/stats.svg" width="100%" alt="GitHub stats and top languages"/>
 
-<br/><br/>
+<br/>
 
-<img src="https://streak-stats.demolab.com?user=devcodex07x&hide_border=true&border_radius=18&background=0A0F1F&stroke=2A3352&ring=8B5CF6&fire=F472B6&currStreakLabel=A5F3FC&sideLabels=CBD5E1&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC" width="70%" alt="GitHub streak"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=devcodex07x&bg_color=0A0F1F&color=A5F3FC&line=8B5CF6&point=F472B6&area=true&area_color=8B5CF6&hide_border=true&custom_title=Contribution%20Activity&radius=16" width="98%" alt="Contribution activity graph"/>
+<img src="assets/contributions.svg" width="100%" alt="Contribution graph"/>
 
 </div>
 
@@ -122,8 +103,6 @@
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:8b5cf6,100:f472b6&height=120&section=footer&text=Thanks%20for%20stopping%20by&fontSize=26&fontColor=ffffff&fontAlignY=68&animation=twinkling" width="100%" alt="footer wave"/>
-
-<sub><i>Design. Code. Ship. Repeat.</i> — <b>Dev Codex</b></sub>
+<img src="assets/footer.svg" width="100%" alt="Thanks for stopping by — Dev Codex"/>
 
 </div>

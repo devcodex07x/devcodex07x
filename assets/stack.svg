@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 274" width="1280" height="274" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="274" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#05070f"/><stop offset="0.5" stop-color="#080d1c"/><stop offset="1" stop-color="#0d0a1f"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.4"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.025"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.40"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.07"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a5f3fc"/><stop offset="0.5" stop-color="#c4b5fd"/><stop offset="1" stop-color="#f9a8d4"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="50"/></filter>
+    <clipPath id="clip"><rect width="1280" height="274" rx="28"/></clipPath>
+    
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1280" height="274" fill="url(#bg)"/>
+    <circle cx="140" cy="30" r="190" fill="url(#g1)" filter="url(#blur)"/>
+    <circle cx="1140" cy="254" r="200" fill="url(#g2)" filter="url(#blur)"/>
+<text x="62" y="54" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13" fill="#a5f3fc" letter-spacing="3">◈ TECH ARSENAL</text>
+<path d="M62 68H1218" stroke="#ffffff" stroke-opacity="0.1"/>
+<rect x="62" y="88" width="144" height="44" rx="13" fill="url(#glass)" stroke="url(#border)" stroke-width="1.2"/>
+<circle cx="84" cy="110.0" r="5" fill="#3178C6"/>
+<text x="100" y="116" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e2e8f0">TypeScript</text>
+<rect x="218" y="88" width="144" height="44" rx="13" fill="url(#glass)" stroke="url(#border)" stroke-width="1.2"/>
+<circle cx="240" cy="110.0" r="5" fill="#F7DF1E"/>
+<text x="256" y="116" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e2e8f0">JavaScript</text>
+<rect x="374" y="88" width="101" height="44" rx="13" fill="url(#glass)" stroke="url(#border)" stroke-width="1.2"/>
+<circle cx="396" cy="110.0" r="5" fill="#61DAFB"/>
+<text x="412" y="116" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e2e8f0">React</text>
+<rect x="487" y="88" width="118" height="44" rx="13" fill="url(#glass)" stroke="url(#border)" stroke-width="1.2"/>
+<circle cx="509" cy="110.0" r="5" fill="#E2E8F0"/>
+<text x="525" y="116" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e2e8f0">Next.js</text>
+<rect x="617" y="88" width="118" height="44" rx="13" fill="url(#glass)" stroke="url(#border)" stroke-width="1.2"/>
+<circle cx="639" cy="110.0" r="5" fill="#5FA04E"/>
+<text x="655" y="116" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e2e8f0">Node.js</text>
+<rect x="747" y="88" width="109" height="44" rx="13" fill="url(#glass)" stroke="url(#border)" stroke-width="1.2"/>
+<circle cx="769" cy="110.0" r="5" fill="#3776AB"/>
+<text x="785" y="116" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e2e8f0">Python</text>
+<rect x="868" y="88" width="92" height="44" rx="13" fill="url(#glass)" stroke="url(#border)" stroke-width="1.2"/>
+<circle cx="890" cy="110.0" r="5" fill="#ED8B00"/>
+<text x="906" y="116" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e2e8f0">Java</text>
+<rect x="972" y="88" width="109" height="44" rx="13" fill="url(#glass)" stroke="url(#border)" stroke-width="1.2"/>
+<circle cx="994" cy="110.0" r="5" fill="#7F52FF"/>
+<text x="1010" y="116" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e2e8f0">Kotlin</text>
+<rect x="1093" y="88" width="92" height="44" rx="13" fill="url(#glass)" stroke="url(#border)" stroke-width="1.2"/>
+<circle cx="1115" cy="110.0" r="5" fill="#0175C2"/>
+<text x="1131" y="116" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e2e8f0">Dart</text>
+<rect x="62" y="144" width="101" height="44" rx="13" fill="url(#glass)" stroke="url(#border)" stroke-width="1.2"/>
+<circle cx="84" cy="166.0" r="5" fill="#E34F26"/>
+<text x="100" y="172" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e2e8f0">HTML5</text>
+<rect x="175" y="144" width="92" height="44" rx="13" fill="url(#glass)" stroke="url(#border)" stroke-width="1.2"/>
+<circle cx="197" cy="166.0" r="5" fill="#1572B6"/>
+<text x="213" y="172" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e2e8f0">CSS3</text>
+<rect x="279" y="144" width="126" height="44" rx="13" fill="url(#glass)" stroke="url(#border)" stroke-width="1.2"/>
+<circle cx="301" cy="166.0" r="5" fill="#06B6D4"/>
+<text x="317" y="172" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e2e8f0">Tailwind</text>
+<rect x="417" y="144" width="83" height="44" rx="13" fill="url(#glass)" stroke="url(#border)" stroke-width="1.2"/>
+<circle cx="439" cy="166.0" r="5" fill="#777BB4"/>
+<text x="455" y="172" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e2e8f0">PHP</text>
+<rect x="512" y="144" width="101" height="44" rx="13" fill="url(#glass)" stroke="url(#border)" stroke-width="1.2"/>
+<circle cx="534" cy="166.0" r="5" fill="#4479A1"/>
+<text x="550" y="172" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e2e8f0">MySQL</text>
+<rect x="625" y="144" width="144" height="44" rx="13" fill="url(#glass)" stroke="url(#border)" stroke-width="1.2"/>
+<circle cx="647" cy="166.0" r="5" fill="#4169E1"/>
+<text x="663" y="172" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e2e8f0">PostgreSQL</text>
+<rect x="781" y="144" width="126" height="44" rx="13" fill="url(#glass)" stroke="url(#border)" stroke-width="1.2"/>
+<circle cx="803" cy="166.0" r="5" fill="#FFCA28"/>
+<text x="819" y="172" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e2e8f0">Firebase</text>
+<rect x="919" y="144" width="83" height="44" rx="13" fill="url(#glass)" stroke="url(#border)" stroke-width="1.2"/>
+<circle cx="941" cy="166.0" r="5" fill="#F05032"/>
+<text x="957" y="172" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e2e8f0">Git</text>
+<rect x="1014" y="144" width="109" height="44" rx="13" fill="url(#glass)" stroke="url(#border)" stroke-width="1.2"/>
+<circle cx="1036" cy="166.0" r="5" fill="#E2E8F0"/>
+<text x="1052" y="172" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e2e8f0">GitHub</text>
+<rect x="62" y="200" width="101" height="44" rx="13" fill="url(#glass)" stroke="url(#border)" stroke-width="1.2"/>
+<circle cx="84" cy="222.0" r="5" fill="#FCC624"/>
+<text x="100" y="228" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e2e8f0">Linux</text>
+<rect x="175" y="200" width="109" height="44" rx="13" fill="url(#glass)" stroke="url(#border)" stroke-width="1.2"/>
+<circle cx="197" cy="222.0" r="5" fill="#2496ED"/>
+<text x="213" y="228" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e2e8f0">Docker</text>
+<rect x="296" y="200" width="118" height="44" rx="13" fill="url(#glass)" stroke="url(#border)" stroke-width="1.2"/>
+<circle cx="318" cy="222.0" r="5" fill="#34A853"/>
+<text x="334" y="228" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e2e8f0">Android</text>
+<rect x="426" y="200" width="126" height="44" rx="13" fill="url(#glass)" stroke="url(#border)" stroke-width="1.2"/>
+<circle cx="448" cy="222.0" r="5" fill="#A78BFA"/>
+<text x="464" y="228" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e2e8f0">AI / LLM</text>
+<rect x="0.75" y="0.75" width="1278.5" height="272.5" rx="28" stroke="url(#border)" stroke-width="1.5"/>
+  </g>
+</svg>
