@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 660" width="1280" height="660" fill="none">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1280" y2="660" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#05070f"/>
+      <stop offset="0.5" stop-color="#080d1c"/>
+      <stop offset="1" stop-color="#0d0a1f"/>
+    </linearGradient>
+    <radialGradient id="pg1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pg2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pglass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.11"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.025"/>
+    </linearGradient>
+    <linearGradient id="pborder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.4"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="icSound" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="icBind" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#ef4444"/>
+    </linearGradient>
+    <linearGradient id="icLudo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="icWa" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4ade80"/>
+      <stop offset="1" stop-color="#16a34a"/>
+    </linearGradient>
+    <filter id="pblur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="55"/>
+    </filter>
+    <clipPath id="pclip">
+      <rect width="1280" height="660" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#pclip)">
+    <rect width="1280" height="660" fill="url(#pbg)"/>
+    <circle cx="1110" cy="120" r="240" fill="url(#pg1)" filter="url(#pblur)"/>
+    <circle cx="160" cy="560" r="220" fill="url(#pg2)" filter="url(#pblur)"/>
+
+    <!-- header -->
+    <text x="62" y="56" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13" fill="#a5f3fc" letter-spacing="3">◈ FEATURED PROJECTS</text>
+    <path d="M62 70H1218" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="1218" y="56" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="12.5" fill="#64748b">github.com/devcodex07x</text>
+
+    <!-- CARD 1 : CODEX SOUND -->
+    <g transform="translate(60 90)">
+      <rect width="570" height="252" rx="22" fill="url(#pglass)" stroke="url(#pborder)" stroke-width="1.4"/>
+      <rect x="28" y="28" width="54" height="54" rx="16" fill="url(#icSound)" fill-opacity="0.22" stroke="url(#icSound)" stroke-opacity="0.6"/>
+      <path d="M46 50v10M52 44v22M58 48v14M64 40v30" stroke="#a5f3fc" stroke-width="2.6" stroke-linecap="round"/>
+      <text x="100" y="50" font-family="'Segoe UI','Inter',Arial,sans-serif" font-weight="800" font-size="23" fill="#f8fafc">CODEX SOUND</text>
+      <text x="100" y="73" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#67e8f9" letter-spacing="1.6">ANDROID · AUDIO · AI</text>
+      <text x="28" y="122" font-family="'Segoe UI','Inter',Arial,sans-serif" font-size="15" fill="#cbd5e1">Premium live mic soundboard — inject any sound,</text>
+      <text x="28" y="144" font-family="'Segoe UI','Inter',Arial,sans-serif" font-size="15" fill="#cbd5e1">song, YouTube video or AI voice straight to the mic.</text>
+      <g font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#cbd5e1">
+        <rect x="28" y="186" width="96" height="30" rx="9" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.35"/>
+        <text x="76" y="205" text-anchor="middle">Root/Shizuku</text>
+        <rect x="134" y="186" width="84" height="30" rx="9" fill="#8b5cf6" fill-opacity="0.14" stroke="#8b5cf6" stroke-opacity="0.4"/>
+        <text x="176" y="205" text-anchor="middle">AI Voice</text>
+        <rect x="228" y="186" width="110" height="30" rx="9" fill="#ec4899" fill-opacity="0.12" stroke="#ec4899" stroke-opacity="0.35"/>
+        <text x="283" y="205" text-anchor="middle">YouTube→Mic</text>
+      </g>
+      <text x="542" y="44" text-anchor="end" font-family="'Segoe UI',Arial,sans-serif" font-size="18" fill="#64748b">↗</text>
+    </g>
+
+    <!-- CARD 2 : DC BIND TOOL -->
+    <g transform="translate(650 90)">
+      <rect width="570" height="252" rx="22" fill="url(#pglass)" stroke="url(#pborder)" stroke-width="1.4"/>
+      <rect x="28" y="28" width="54" height="54" rx="16" fill="url(#icBind)" fill-opacity="0.2" stroke="url(#icBind)" stroke-opacity="0.6"/>
+      <path d="M47 62l16-16M49 45l8 8M58 66l14-14" stroke="#fde68a" stroke-width="2.6" stroke-linecap="round"/>
+      <text x="100" y="50" font-family="'Segoe UI','Inter',Arial,sans-serif" font-weight="800" font-size="23" fill="#f8fafc">DC BIND TOOL</text>
+      <text x="100" y="73" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#fbbf24" letter-spacing="1.6">BIND-INFO-FF · WEB + ANDROID</text>
+      <text x="28" y="122" font-family="'Segoe UI','Inter',Arial,sans-serif" font-size="15" fill="#cbd5e1">Game account binding &amp; info toolkit with a sleek</text>
+      <text x="28" y="144" font-family="'Segoe UI','Inter',Arial,sans-serif" font-size="15" fill="#cbd5e1">website plus a native Android app.</text>
+      <g font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#cbd5e1">
+        <rect x="28" y="186" width="70" height="30" rx="9" fill="#f59e0b" fill-opacity="0.13" stroke="#f59e0b" stroke-opacity="0.4"/>
+        <text x="63" y="205" text-anchor="middle">Dart</text>
+        <rect x="108" y="186" width="80" height="30" rx="9" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.35"/>
+        <text x="148" y="205" text-anchor="middle">Website</text>
+        <rect x="198" y="186" width="92" height="30" rx="9" fill="#8b5cf6" fill-opacity="0.14" stroke="#8b5cf6" stroke-opacity="0.4"/>
+        <text x="244" y="205" text-anchor="middle">Android</text>
+      </g>
+      <text x="542" y="44" text-anchor="end" font-family="'Segoe UI',Arial,sans-serif" font-size="18" fill="#64748b">↗</text>
+    </g>
+
+    <!-- CARD 3 : LUDO NOVA -->
+    <g transform="translate(60 360)">
+      <rect width="570" height="252" rx="22" fill="url(#pglass)" stroke="url(#pborder)" stroke-width="1.4"/>
+      <rect x="28" y="28" width="54" height="54" rx="16" fill="url(#icLudo)" fill-opacity="0.2" stroke="url(#icLudo)" stroke-opacity="0.6"/>
+      <rect x="43" y="43" width="24" height="24" rx="6" stroke="#a7f3d0" stroke-width="2.4"/>
+      <circle cx="49" cy="49" r="2.4" fill="#a7f3d0"/>
+      <circle cx="61" cy="61" r="2.4" fill="#a7f3d0"/>
+      <text x="100" y="50" font-family="'Segoe UI','Inter',Arial,sans-serif" font-weight="800" font-size="23" fill="#f8fafc">LUDO NOVA</text>
+      <text x="100" y="73" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#5eead4" letter-spacing="1.6">WEB GAME · MULTIPLAYER</text>
+      <text x="28" y="122" font-family="'Segoe UI','Inter',Arial,sans-serif" font-size="15" fill="#cbd5e1">A modern, fast and beautifully animated Ludo</text>
+      <text x="28" y="144" font-family="'Segoe UI','Inter',Arial,sans-serif" font-size="15" fill="#cbd5e1">board game built for the browser.</text>
+      <g font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#cbd5e1">
+        <rect x="28" y="186" width="112" height="30" rx="9" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.38"/>
+        <text x="84" y="205" text-anchor="middle">JavaScript</text>
+        <rect x="150" y="186" width="104" height="30" rx="9" fill="#0ea5e9" fill-opacity="0.13" stroke="#0ea5e9" stroke-opacity="0.4"/>
+        <text x="202" y="205" text-anchor="middle">Web Game</text>
+        <rect x="264" y="186" width="92" height="30" rx="9" fill="#8b5cf6" fill-opacity="0.14" stroke="#8b5cf6" stroke-opacity="0.4"/>
+        <text x="310" y="205" text-anchor="middle">Fun UI</text>
+      </g>
+      <text x="542" y="44" text-anchor="end" font-family="'Segoe UI',Arial,sans-serif" font-size="18" fill="#64748b">↗</text>
+    </g>
+
+    <!-- CARD 4 : WHATSAPP GATEWAY -->
+    <g transform="translate(650 360)">
+      <rect width="570" height="252" rx="22" fill="url(#pglass)" stroke="url(#pborder)" stroke-width="1.4"/>
+      <rect x="28" y="28" width="54" height="54" rx="16" fill="url(#icWa)" fill-opacity="0.2" stroke="url(#icWa)" stroke-opacity="0.6"/>
+      <path d="M55 40c-7.5 0-13.5 6-13.5 13.2 0 2.4.7 4.6 1.8 6.6L41 67l7.5-2c1.9 1 4 1.6 6.5 1.6 7.5 0 13.5-6 13.5-13.3S62.5 40 55 40z" stroke="#bbf7d0" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M49 51c2.2 4.6 5.4 7.6 9.8 9.4" stroke="#bbf7d0" stroke-width="2.4" stroke-linecap="round"/>
+      <text x="100" y="50" font-family="'Segoe UI','Inter',Arial,sans-serif" font-weight="800" font-size="23" fill="#f8fafc">WHATSAPP GATEWAY</text>
+      <text x="100" y="73" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#86efac" letter-spacing="1.6">AUTOMATION · API</text>
+      <text x="28" y="122" font-family="'Segoe UI','Inter',Arial,sans-serif" font-size="15" fill="#cbd5e1">Self-hosted gateway to automate WhatsApp</text>
+      <text x="28" y="144" font-family="'Segoe UI','Inter',Arial,sans-serif" font-size="15" fill="#cbd5e1">messaging with a clean, developer-friendly API.</text>
+      <g font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#cbd5e1">
+        <rect x="28" y="186" width="84" height="30" rx="9" fill="#4ade80" fill-opacity="0.12" stroke="#4ade80" stroke-opacity="0.38"/>
+        <text x="70" y="205" text-anchor="middle">Node</text>
+        <rect x="122" y="186" width="110" height="30" rx="9" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.35"/>
+        <text x="177" y="205" text-anchor="middle">Automation</text>
+        <rect x="242" y="186" width="70" height="30" rx="9" fill="#8b5cf6" fill-opacity="0.14" stroke="#8b5cf6" stroke-opacity="0.4"/>
+        <text x="277" y="205" text-anchor="middle">API</text>
+      </g>
+      <text x="542" y="44" text-anchor="end" font-family="'Segoe UI',Arial,sans-serif" font-size="18" fill="#64748b">↗</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="1278.5" height="658.5" rx="28" stroke="url(#pborder)" stroke-width="1.5"/>
+  </g>
+</svg>
