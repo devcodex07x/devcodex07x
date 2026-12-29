@@ -32,6 +32,11 @@
 
 <br/><br/>
 
+<!-- ═══════════════════ LIVE MULTIPLAYER BUILD (self-hosted) ═══════════════════ -->
+<img src="assets/live-build.svg" width="100%" alt="Realtime multiplayer cursors building the Dev Codex profile live — then deleting and scrolling down"/>
+
+<br/><br/>
+
 <!-- ═══════════════════════ ABOUT ═══════════════════════ -->
 <img src="assets/about.svg" width="100%" alt="About Dev Codex"/>
 
